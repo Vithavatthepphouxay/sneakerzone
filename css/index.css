@@ -164,7 +164,7 @@ nav a.active {
 }
 .hero h1 {
   font-size:clamp(34px,3.9vw,64px);
-  line-height:1;
+  line-height:1.25;
   font-weight:900;
   font-style:italic;
   margin:14px 0 12px
@@ -264,6 +264,30 @@ nav a.active {
   align-items:center;
   padding:24px 36px 14px
 }
+.recommendations {
+  padding-top: 34px
+}
+.recommend-intro {
+  text-align:center;
+  max-width:580px;
+  margin:0 auto 4px;
+  padding:0 20px
+}
+.recommend-kicker {
+  color:var(--red);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px
+}
+.recommend-intro h2 {
+  font-size:clamp(24px,3vw,32px);
+  margin:8px 0
+}
+.recommend-intro p {
+  color:var(--gray);
+  font-size:14px;
+  line-height:1.6
+}
 .sec-head h2 {
   font-size:17px;
   font-weight:700;
@@ -281,7 +305,7 @@ nav a.active {
   gap:12px;
   padding:0 36px
 }
-/* Product Cards (No Background Pattern) */
+
 .card {
   border:1px solid var(--line);
   border-radius:10px;
@@ -435,6 +459,50 @@ nav a.active {
   object-fit:cover;
   object-position:right center;
   z-index:1
+}
+footer {
+  background:var(--dark);
+  color:#fff;
+  padding:26px 40px 14px
+}
+.fgrid {
+  display:grid;
+  grid-template-columns:1.6fr 1fr 1fr 1fr;
+  gap:20px;
+  padding-bottom:20px;
+  border-bottom:1px solid #2c2c3a
+}
+.fgrid h5 {
+  font-size:12px;
+  font-weight:700;
+  margin-bottom:10px
+}
+.fgrid p,.fgrid a {
+  display:block;
+  font-size:11px;
+  color:#a3a3b0;
+  margin-bottom:7px;
+  line-height:1.5
+}
+.fgrid a:hover {
+  color:#fff
+}
+.flogo {
+  font-size:17px;
+  font-weight:800;
+  margin-bottom:8px
+}
+.flogo b {
+  color:var(--red)
+}
+.copy {
+  font-size:10px;
+  color:#a3a3b0;
+  padding-top:14px
+}
+@media (max-width:900px) {
+  .recommendations { padding-top:26px }
+  .recommend-intro p { font-size:13px }
 }
 @media (max-width:900px) {
   html,body {

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
@@ -13,7 +13,7 @@
   <a class="logo" href="index.html"><img src="images/logo.png" alt=""><span>Sneaker<b>Zone</b></span></a>
   <nav>
     <a href="index.html">Trang chủ</a>
-    <a class="active" href="san-pham.html">Sản phẩm ⌄</a>
+    <a class="active" href="san-pham.html">Sản phẩm</a>
     <a href="gioi-thieu.html">Giới thiệu</a>
     <a href="tin-tuc.html">Tin tức</a>
     <a href="lien-he.html">Liên hệ</a>
@@ -30,22 +30,23 @@
 <div class="wrap">
   <aside class="filter">
     <h3>Thương hiệu</h3>
-    <label><input type="checkbox" checked> Nike</label>
+    <label><input type="checkbox"> Nike</label>
     <label><input type="checkbox"> Adidas</label>
     <label><input type="checkbox"> Jordan</label>
     <label><input type="checkbox"> Puma</label>
     <label><input type="checkbox"> New Balance</label>
     <h3 style="margin-top:14px">Khoảng giá</h3>
-    <label><input type="radio" name="gia" checked> Dưới 1.500.000đ</label>
+    <label><input type="radio" name="gia" checked> T&#7845;t c&#7843; m&#7913;c gi&#225;</label>
+    <label><input type="radio" name="gia"> Dưới 1.500.000đ</label>
     <label><input type="radio" name="gia"> 1.500.000đ - 3.000.000đ</label>
     <label><input type="radio" name="gia"> Trên 3.000.000đ</label>
     <h3 style="margin-top:14px">Size</h3>
-    <div class="sizes" id="sizes"><button>38</button><button>39</button><button>40</button><button class="on">41</button><button>42</button><button>43</button></div>
+    <div class="sizes" id="sizes"><button>38</button><button>39</button><button>40</button><button>41</button><button>42</button><button>43</button></div>
     <button class="apply" onclick="alert('Đã áp dụng bộ lọc')">Áp dụng bộ lọc</button>
   </aside>
   <main>
     <div class="bar"><span>Hiển thị 6 trên 24 sản phẩm</span>
-      <select><option>Sắp xếp: Mới nhất</option><option>Giá tăng dần</option><option>Giá giảm dần</option></select></div>
+      <select><option>Sắp xếp: Mới nhất</option><option>Giá tăng dần</option><option>Giá giảm dần</option><option>&#272;&#225;nh gi&#225; cao nh&#7845;t</option></select></div>
     <div class="grid3" id="list"></div>
     <div class="pager" id="pager"><button class="on">1</button><button>2</button><button>3</button><button>›</button></div>
   </main>
@@ -54,13 +55,14 @@
 <footer>
   <div class="fgrid">
     <div><div class="flogo">Sneaker<b>Zone</b></div><p>Giày thể thao chính hãng – Phong cách dẫn đầu.<br>Giao nhanh toàn quốc, đổi trả trong 7 ngày.</p></div>
-    <div><h5>Danh mục</h5><a href="#">Giày chạy bộ</a><a href="#">Giày bóng rổ</a><a href="#">Giày sneaker</a><a href="#">Phụ kiện</a></div>
+    <div><h5>Danh mục</h5><a href="#">Giày chạy bộ</a><a href="#">Giày bóng rổ</a><a href="#">Giày thể thao</a><a href="#">Phụ kiện</a></div>
     <div><h5>Hỗ trợ</h5><a href="#">Chính sách đổi trả</a><a href="#">Hướng dẫn chọn size</a><a href="#">Vận chuyển</a><a href="#">Câu hỏi thường gặp</a></div>
-    <div><h5>Liên hệ</h5><p>Hotline: 1900 0000</p><p>hotro@sneakerzone.vn</p><p>8:00 – 21:00 hằng ngày</p></div>
+    <div><h5>Liên hệ</h5><p>Điện thoại hỗ trợ: 1900 0000</p><p>hotro@sneakerzone.vn</p><p>8:00 – 21:00 hằng ngày</p></div>
   </div>
   <div class="copy">© 2026 SneakerZone – Bản thiết kế minh họa</div>
 </footer>
 
 <script src="js/san-pham.js"></script>
+<script src="js/store.js"></script>
 </body>
 </html>

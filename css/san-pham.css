@@ -258,7 +258,7 @@ nav a.active {
   margin-top:6px
 }
 .rate::before {
-  content:"★";
+  content:"\2605";
   color:#f5a623;
   margin-right:4px
 }
