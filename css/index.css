@@ -578,7 +578,6 @@ footer {
   }
 }
 
-/* Hamburger menu */
 .menu-toggle {
     display: none;
     width: 38px;
@@ -598,7 +597,6 @@ footer {
     border-radius: 3px;
 }
 
-/* Mobile menu */
 @media (max-width: 900px) {
     header {
         height: auto;
@@ -621,25 +619,20 @@ footer {
         gap: 12px;
     }
 
-    .menu-toggle {
-        display: block;
-        order: 1;
-        flex-shrink: 0;
-    }
+.menu-toggle {
+    order: 1;
+}
 
-    .search {
-        display: flex;
-        order: 2;
-        flex: 1;
-        min-width: 0;
-        height: 42px;
-    }
+.search {
+    order: 2;
+    flex: 1;
+    min-width: 0;
+}
 
-    .search input {
-        width: 100%;
-        min-width: 0;
-    }
-
+.tools > svg {
+    order: 3;
+    flex-shrink: 0;
+}
     nav {
         display: none;
         order: 3;
