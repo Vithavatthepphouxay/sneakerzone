@@ -646,3 +646,31 @@ footer {
         display: flex;
     }
 }
+
+@media (max-width: 900px) {
+
+    .tools {
+        display: flex !important;
+        width: 100% !important;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .tools .menu-toggle {
+        display: block !important;
+        order: 1 !important;
+        flex-shrink: 0;
+    }
+
+    .tools .search {
+        display: flex !important;
+        order: 2 !important;
+        flex: 1 !important;
+        min-width: 0;
+    }
+
+    .tools > svg {
+        order: 3 !important;
+        flex-shrink: 0;
+    }
+}
