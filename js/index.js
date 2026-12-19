@@ -32,3 +32,23 @@ document.addEventListener('DOMContentLoaded', function () {
   hero.addEventListener('mouseenter', () => clearInterval(timer));
   hero.addEventListener('mouseleave', () => { clearInterval(timer); timer = setInterval(() => showSlide(current + 1), 5000); });
 });
+document.addEventListener('DOMContentLoaded', function () {
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    if (!menuToggle || !mainNav) return;
+
+    menuToggle.addEventListener('click', function () {
+        mainNav.classList.toggle('active');
+
+        const isOpen = mainNav.classList.contains('active');
+        menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    mainNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            mainNav.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+        });
+    });
+});
