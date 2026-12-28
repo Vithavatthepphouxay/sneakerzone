@@ -487,3 +487,21 @@ footer { flex-shrink:0; margin-top:auto; }
   cursor:pointer;
 }
 .wrap .grid3 .card .cart svg { width:15px; height:15px; }
+
+.wrap .grid3 .card .cart, .apply {
+  background: linear-gradient(135deg, #ff4b55, #c4101a);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(224,32,43,.35);
+  transition: transform .2s, box-shadow .2s, filter .2s;
+}
+
+.wrap .grid3 .card .cart:hover, .apply:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(224,32,43,.45);
+  filter: brightness(1.1);
+}
+
+.wrap .grid3 .card .cart:active, .apply:active {
+  transform: scale(.94);
+  box-shadow: 0 2px 5px rgba(224,32,43,.3);
+}

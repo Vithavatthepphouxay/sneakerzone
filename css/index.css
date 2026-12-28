@@ -648,3 +648,20 @@ footer {
     display: flex;
   }
 }
+.card .cart, .btn-red {
+  background: linear-gradient(135deg, #ff4b55, #c4101a);
+  box-shadow: 0 4px 10px rgba(224,32,43,.35);
+  transition: transform .2s, box-shadow .2s, filter .2s;
+}
+
+.card .cart { border-radius: 10px; }
+
+.card .cart:hover, .btn-red:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(224,32,43,.45);
+  filter: brightness(1.1);
+}
+
+.card .cart:active, .btn-red:active {
+  transform: scale(.94);
+}
