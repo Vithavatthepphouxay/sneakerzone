@@ -83,7 +83,7 @@
     };
   }
   function productCard(p) {
-    return '<article class="card"><span class="badge">'+p.discount+'</span><img src="images/'+p.image+'" alt="'+p.name+'"><h3>'+p.name+'</h3><div class="price">'+money(p.price)+' <s>'+money(p.oldPrice)+'</s></div><div class="rate">'+p.rating+' ('+p.reviews+' &#273;&#225;nh gi&#225;)</div><div class="buy-row"><select class="product-size" aria-label="Ch&#7885;n size gi&#224;y">'+p.sizes.map(s=>'<option value="'+s+'">Size '+s+'</option>').join('')+'</select><button class="cart" type="button" data-add="'+p.id+'" aria-label="Th&#234;m '+p.name+' v&#224;o gi&#7887; h&#224;ng">+</button></div></article>';
+    return '<article class="card"><span class="badge">'+p.discount+'</span><img src="images/'+p.image+'" alt="'+p.name+'"><h3>'+p.name+'</h3><div class="price">'+money(p.price)+' <s>'+money(p.oldPrice)+'</s></div><div class="rate">'+p.rating+' ('+p.reviews+' &#273;&#225;nh gi&#225;)</div><div class="buy-row"><select class="product-size" aria-label="Ch&#7885;n size gi&#224;y">'+p.sizes.map(s=>'<option value="'+s+'">Size '+s+'</option>').join('')+'</select><button class="cart" type="button" data-add="'+p.id+'" aria-label="Th&#234;m '+p.name+' v&#224;o gi&#7887; h&#224;ng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11h11.6L21 8H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg></button></div></article>';
   }
   function setupHeader() {
     const tools = document.querySelector('.tools'); if (!tools) return;
